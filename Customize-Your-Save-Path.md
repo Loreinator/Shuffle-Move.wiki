@@ -35,6 +35,8 @@ Note that any downloaded updates will appear at C:/ShuffleMove/Shuffle Move vX.X
 
 ###The *.bat script
 ####Modify the script
+**Please save this modified script with another name so that updates will not overwrite your modifications.**
+
 For Windows users, this will allow you to customize a simple script that will point the jar to a defined folder for all saving and loading. Simply modify the line 
 
 `start "Shuffle Move" /MIN java -jar "Shuffle Move v0.3.23_eclipse.jar" %*`
@@ -46,8 +48,11 @@ This example will cause the *.bat script to always launch the program pointing t
 Simply call the script while passing "C:/ShuffleMove" as the argument. Ensure that the path is properly encapsulated in double quotation marks.
 
 ###The *.sh script
+Note that for either method, the script will need to be made executable to be used. On Ubuntu this is accomplished through `chmod +x <file name>`
 ####Modify the script
-For Windows users, this will allow you to customize a simple script that will point the jar to a defined folder for all saving and loading. Simply modify the line 
+**Please save this modified script with another name so that updates will not overwrite your modifications.**
+
+For Linux and Macintosh users, this will allow you to customize a simple script that will point the jar to a defined folder for all saving and loading. Simply modify the line 
 
 `java -jar "Shuffle Move v0.3.23_eclipse.jar" "$@"`
 To something like this:
