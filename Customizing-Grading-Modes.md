@@ -36,7 +36,7 @@ All available sorting arguments are specified [here](https://github.com/Loreinat
 * MOVE: Sorts ascending by move coordinates
 * NOCOIN: Sorts by putting all non-gold moves at the top, followed by the descending order of Gold
 * GOLD_THRESHOLD: Sorts by putting all Gold-producing moves at the top, and all non-gold moves at the bottom (no order within the groups)
-* COMBOS_THRESHOLD: Sorts by putting all Combo-producing moves at the top, and all non-combo moves at the bottom (no order within the groups)
+* COMBOS_THRESHOLD: Sorts by putting all Combo-producing moves at the top, and all non-combo moves at the bottom (no order within the groups). This may seem useless, since it doesn't do anything on its own, but it is meant to be used with the threshold value in front of it - like 3COMBOS_THRESHOLD making all 3+ combos go to the top and everything else get sent below, to allow them to be sorted within the two categories without any issues.
 
 # Extra Syntax
 
