@@ -21,7 +21,7 @@ The format is rather simple:
 * `<SORT_ARGS>` is a list of sorting comparators, as defined below.
 * `<true/false>` is either `true` or `false` to specify if the given name is a custom name or not. If you want it to look it up as i18n then specify false. If you want it to ignore i18n then specify true.
 
-**Note: All `SORT_ARGS` lists given will be appended by the default grading mode description as specified [here](https://github.com/Loreinator/Shuffle-Move/blob/released/src/shuffle/fwk/GradingMode.java#L47) which as of v0.3.33 is `GOLD,SCORE,COMBOS,DISRUPTIONS,BLOCKS,PROGRESS,MOVE`.**
+**Note: All `SORT_ARGS` lists given will be internally appended by the default grading mode description as specified [here](https://github.com/Loreinator/Shuffle-Move/blob/released/src/shuffle/fwk/GradingMode.java#L47) which as of v0.3.33 is `GOLD,SCORE,COMBOS,DISRUPTIONS,BLOCKS,PROGRESS,MOVE`.**
 
 # Sort Arguments
 
