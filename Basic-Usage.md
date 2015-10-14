@@ -157,7 +157,7 @@ Describe the issue in the text box, then press "Create Bug Report".
 
 ![Create the Bug Report](http://i.imgur.com/BuX4HQd.png)
 
-When created, the program will tell you exactly where it was saved in the alerts box.
+When created, the program will tell you exactly where it was saved in the alerts box. In the latest versions it will also attempt to open your desktop's file manager to the directory in which it was saved.
 
 ![The Bug Report Path](http://i.imgur.com/F6Y76Sg.png)
 
