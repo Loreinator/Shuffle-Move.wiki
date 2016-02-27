@@ -40,7 +40,7 @@ INTEGER ICON_HEIGHT 50
 ### Stage Type Icon Size - Keep at a 3:1 ratio
 INTEGER TYPE_WIDTH 48
 INTEGER TYPE_HEIGHT 16
-### (Coming in 0.3.47) Global UI Font Scaling
+### (Coming in 0.3.47) Global UI Font Scaling - Even scales the other configurable fonts
 INTEGER FONT_SIZE_SCALING 100
 ### Indicator Font Size (Fallback for missing icons)
 FONT INDICATOR_FONT Arial 1 24
