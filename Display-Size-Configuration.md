@@ -16,7 +16,14 @@ To modify a preference, do the following:
 4 Save the file
 5 Open Shuffle-Move and observe the changes
 
-## Preference Keys
+## Preference Keys (Scaling - coming in v0.3.47)
+### Global UI Font Scaling - Even scales the other configurable fonts
+INTEGER FONT_SIZE_SCALING 100
+### Global UI Image Scaling - Even scales the other configurable images
+INTEGER IMAGE_SCALING 100
+### Global UI Border Scaling - Even scales the other configurable borders
+INTEGER BORDER_SCALING 100
+## Preference Keys (Tuning)
 Below are the keys for each aspect of the interface.
 ### Roster Editor Borders
 `INTEGER ROSTER_CELL_BORDER_THICK 1`
@@ -40,8 +47,6 @@ INTEGER ICON_HEIGHT 50
 ### Stage Type Icon Size - Keep at a 3:1 ratio
 INTEGER TYPE_WIDTH 48
 INTEGER TYPE_HEIGHT 16
-### (Coming in 0.3.47) Global UI Font Scaling - Even scales the other configurable fonts
-INTEGER FONT_SIZE_SCALING 100
 ### Indicator Font Size (Fallback for missing icons)
 FONT INDICATOR_FONT Arial 1 24
 ### Font for "Mode" Above The Paint Pallet
