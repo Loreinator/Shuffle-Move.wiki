@@ -10,11 +10,11 @@ To find your preferences location, do the following:
 
 ## Modifying preferences
 To modify a preference, do the following:
-1 Exit any running Shuffle-Move programs.
-2 Open your preferences.txt file
-3 Make any modifications you need
-4 Save the file
-5 Open Shuffle-Move and observe the changes
+1. Exit any running Shuffle-Move programs.
+2. Open your preferences.txt file
+3. Make any modifications you need
+4. Save the file
+5. Open Shuffle-Move and observe the changes
 
 ## Preference Keys (Scaling - coming in v0.3.47)
 ### Global UI Font Scaling - Even scales the other configurable fonts
